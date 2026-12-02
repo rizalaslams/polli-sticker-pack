@@ -1,0 +1,16 @@
+{
+  "pack": "grumpy-office-cat",
+  "model": "tongyi-mai/z-image-turbo",
+  "size": [512, 512],
+  "seed": 7,
+  "style": "flat vector sticker, thick white border, bold outlines, simple pastel background",
+  "character": "a chubby orange cat with a unibrow",
+  "stickers": [
+    { "file": "stickers/01.png", "caption": "before coffee" },
+    { "file": "stickers/02.png", "caption": "pointing at the deadline" },
+    { "file": "stickers/03.png", "caption": "confetti! (rare)" },
+    { "file": "stickers/04.png", "caption": "no idea, honestly" },
+    { "file": "stickers/05.png", "caption": "out of coffee" },
+    { "file": "stickers/06.png", "caption": "task done, barely" }
+  ]
+}
